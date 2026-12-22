@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>FirebaseAppDelegateProxyEnabled</key>
+	<false/>
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsArbitraryLoadsInWebContent</key>
+		<true/>
+	</dict>
+	<key>NSCameraUsageDescription</key>
+	<string>Allow taking a photo when you choose to upload one.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Allow recording audio when you choose to use media capture.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Allow selecting photos to upload.</string>
+	<key>NSUserTrackingUsageDescription</key>
+	<string>Allow measurement of advertising performance.</string>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>remote-notification</string>
+	</array>
+</dict>
+</plist>

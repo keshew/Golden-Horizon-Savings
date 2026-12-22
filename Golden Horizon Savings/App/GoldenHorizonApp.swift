@@ -3,12 +3,13 @@ import SwiftUI
 
 @main
 struct GoldenHorizonApp: App {
+    @UIApplicationDelegateAdaptor(ReceiptDelegate.self) private var receiptDelegate
     @StateObject private var store = SavingsStore()
     @Environment(\.scenePhase) private var phase
 
     var body: some Scene {
         WindowGroup {
-            RootView()
+            ArrivalPresentation()
                 .environmentObject(store)
                 .environment(\.locale, Locale(identifier: "en_US"))
                 .environment(\.calendar, .savings)
