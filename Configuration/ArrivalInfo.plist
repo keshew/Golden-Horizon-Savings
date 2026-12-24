@@ -9,14 +9,6 @@
 		<key>NSAllowsArbitraryLoadsInWebContent</key>
 		<true/>
 	</dict>
-	<key>NSCameraUsageDescription</key>
-	<string>Allow taking a photo when you choose to upload one.</string>
-	<key>NSMicrophoneUsageDescription</key>
-	<string>Allow recording audio when you choose to use media capture.</string>
-	<key>NSPhotoLibraryUsageDescription</key>
-	<string>Allow selecting photos to upload.</string>
-	<key>NSUserTrackingUsageDescription</key>
-	<string>Allow measurement of advertising performance.</string>
 	<key>UIBackgroundModes</key>
 	<array>
 		<string>remote-notification</string>
